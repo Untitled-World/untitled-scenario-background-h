@@ -7,5 +7,5 @@
   "keyType": "bundle-name",
   "urlTemplate": "https://untitled-world.github.io/untitled-scenario-background-h/{path}",
   "deliveryBaseUrl": "https://untitled-world.github.io/untitled-scenario-background-h/",
-  "status": "planned"
+  "status": "ready"
 }
